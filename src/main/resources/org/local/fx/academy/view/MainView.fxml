@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="mainLayout" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.local.fx.academy.controller.MainController">
+
+    <left>
+        <VBox spacing="5.0" style="-fx-background-color: #2c3e50; -fx-pref-width: 220;">
+            <padding>
+                <Insets top="20" right="0" bottom="20" left="0"/>
+            </padding>
+
+            <Label text="ACADEMIE" textFill="WHITE">
+                <font>
+                    <Font name="Segoe UI Bold" size="24.0" />
+                </font>
+                <VBox.margin>
+                    <Insets bottom="30.0" left="20.0" />
+                </VBox.margin>
+            </Label>
+
+            <Button fx:id="btnFilieres" text="Filières" maxWidth="Infinity" onAction="#showFilieres" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 20;"/>
+            <Button fx:id="btnCours" text="Cours" maxWidth="Infinity" onAction="#showCours" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 20;"/>
+            <Button fx:id="btnEtudiants" text="Étudiants" maxWidth="Infinity" onAction="#showEtudiants" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 20;"/>
+            <Button fx:id="btnDossiers" text="Dossiers" maxWidth="Infinity" onAction="#showDossiers" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 20;"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label text="Bienvenue dans l'espace de gestion">
+                <font>
+                    <Font size="22.0" />
+                </font>
+            </Label>
+            <Label text="Sélectionnez un module dans le menu à gauche" textFill="#7f8c8d"/>
+        </VBox>
+    </center>
+
+</BorderPane>
